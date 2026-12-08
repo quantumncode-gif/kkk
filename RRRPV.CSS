@@ -1,0 +1,63 @@
+body{
+    background-color:green;
+    color: red;
+}
+/* Menu Section */
+.menu-section {
+    padding: 3rem 4%;
+    text-align: center;
+}
+.card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 2.5rem;
+    border-radius:0%;
+    box-shadow: none;
+    
+        color: blue;
+}
+
+.kip {
+    background-color:yellow;
+    padding: 1rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.02);
+    transition: var(--transition);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.kip:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.kip h2 {
+    margin-bottom: 1rem;
+}
+
+.kip p {
+    font-size: 1rem;
+    opacity: 10;
+    margin-bottom: 1.5rem;
+
+}
+
+.kip .price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+#email{
+    text-align: center;
+    color: white;
+}
+button{
+    text-align: center;
+}
+input{
+    text-align: center;
+}
+button{
+    background-color: blue;
+    text-align: center;
+}
